@@ -9,6 +9,7 @@
 | ファイル | 用途 |
 |---|---|
 | [docs/design.md](docs/design.md) | 人が受け渡す会議の設計案・終了条件 |
+| [docs/chat-coordinator-spec.md](docs/chat-coordinator-spec.md) | 元のChat進行基盤を匿名で再設計するための仕様記述（コードなし） |
 | [docs/status.md](docs/status.md) | 元になった試行の到達点と、この配布物の未検証範囲 |
 | [templates/agenda.md](templates/agenda.md) | 試す議題と参加者・上限の記入欄 |
 | [templates/turn.md](templates/turn.md) | 各参加者の返事の書式 |
